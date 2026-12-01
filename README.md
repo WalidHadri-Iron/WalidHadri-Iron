@@ -43,11 +43,11 @@ Forward Deployed Engineer and AI engineer in Paris, trained in applied maths at 
 
 <!-- WRITING:START -->
 
+- <samp>1 Dec 2026</samp> &nbsp;[Google Cloud’s Agentic Architect certification: what you learn and how you’re assessed](https://walidhadri.medium.com/google-clouds-agentic-architect-certification-what-you-learn-and-how-you-re-assessed-2e0beaa3e1cd)
+- <samp>30 Nov 2026</samp> &nbsp;[Can’t Access Anthropic’s FDE Path? Here’s What You Can Learn for Free](https://walidhadri.medium.com/cant-access-anthropic-s-fde-path-here-s-what-you-can-learn-for-free-a68fcdd1c0c5)
 - <samp>28 Nov 2026</samp> &nbsp;[Your CLAUDE.md Might Be Making Claude Code Worse](https://pub.towardsai.net/your-claude-md-might-be-making-claude-code-worse-d3ce503e8342)
 - <samp>27 Nov 2026</samp> &nbsp;[This free tool will turn a GitHub link into diagrams and video explainers](https://ai.plainenglish.io/this-free-tool-will-turn-a-github-link-into-diagrams-and-video-explainers-9eca87a8bd94)
 - <samp>25 Nov 2026</samp> &nbsp;[How to stop hitting Claude Code limits so quickly](https://walidhadri.medium.com/how-to-stop-hitting-claude-code-limits-so-quickly-85bd13be3c9b)
-- <samp>24 Nov 2026</samp> &nbsp;[OCR in 2026: which models to run, what they cost, and how they compare](https://walidhadri.medium.com/ocr-in-2026-which-models-to-run-what-they-cost-and-how-they-compare-59579f0ac1b0)
-- <samp>23 Nov 2026</samp> &nbsp;[What happens inside an AI coding agent](https://medium.com/data-science-collective/what-happens-inside-an-ai-coding-agent-962828b360ab)
 
 <!-- WRITING:END -->
 
