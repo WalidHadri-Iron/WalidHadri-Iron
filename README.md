@@ -33,7 +33,7 @@ Forward Deployed Engineer and AI engineer in Paris, trained in applied maths at 
 
 <!-- VIDEOS:START -->
 <p>
-<a href="https://www.youtube.com/watch?v=cLMOE6Vl8jQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos/video-1-dark.svg"><img alt="In 35 Minutes, You&#x27;ll Understand AI Coding Agents (Claude Code, Codex, Cursor)" src="assets/videos/video-1-light.svg" width="50%"></picture></a><a href="https://www.youtube.com/watch?v=qNbfTr6f2DA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos/video-2-dark.svg"><img alt="Give Me 34 Minutes, I&#x27;ll Make AI Agents Click Forever" src="assets/videos/video-2-light.svg" width="50%"></picture></a>
+<a href="https://www.youtube.com/watch?v=qoTOg2y4XNo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos/video-1-dark.svg"><img alt="Give Me 35 Minutes and You&#x27;ll Understand How LLMs Are Trained" src="assets/videos/video-1-light.svg" width="50%"></picture></a><a href="https://www.youtube.com/watch?v=cLMOE6Vl8jQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos/video-2-dark.svg"><img alt="In 35 Minutes, You&#x27;ll Understand AI Coding Agents (Claude Code, Codex, Cursor)" src="assets/videos/video-2-light.svg" width="50%"></picture></a>
 </p>
 <!-- VIDEOS:END -->
 
